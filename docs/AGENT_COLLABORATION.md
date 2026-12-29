@@ -91,6 +91,20 @@ Quando houver alternativas:
 
 ## 7. Histórico de comunicação
 
+### [2026-12-29 15:38 UTC-03] [Agente de documentação]
+- **Tipo:** CONCLUÍDO / UPDATE
+- **Tarefa:** Registrar a baseline inicial de versão do JardinAi 40.
+- **Arquivos alterados:** `README.md`, `AGENTS.md`, `docs/PRODUCT_CONTEXT.md`, `docs/ARCHITECTURE.md`, `docs/AGENT_COLLABORATION.md`, `CHANGELOG.md`.
+- **O que foi feito:** Formalizada a identificação **JardinAi 40 — Frontend 100.0.0** como baseline inicial de desenvolvimento. Documentados escopo, limites conhecidos e regra para futuras versões.
+- **Decisões confirmadas:** Usar 100.0.0 como identificador da primeira baseline do frontend; não tratar essa baseline como release de produção.
+- **Propostas ainda não aprovadas:** Critérios detalhados de aceite para a próxima versão funcional e política definitiva de versionamento de backend/API.
+- **Testes executados e resultados:** Nenhum teste de aplicação foi executado; tarefa exclusivamente documental. A existência de build/testes não foi presumida.
+- **Riscos/bloqueios:** Frontend ainda demonstrativo e sem integração com banco, autenticação, portal autenticado ou motor de escalas.
+- **Próximo passo recomendado:** Auditar o frontend e executar build/testes para estabelecer o estado técnico verificável da baseline.
+- **Agente destinatário (se houver):** Próximo agente de frontend/revisão técnica.
+
+---
+
 ### [2026-12-29] [Agente de consolidação de contexto]
 - **Tipo:** CONCLUÍDO / HANDOFF
 - **Tarefa:** Consolidar o contexto de produto e arquitetura do JardinAi 40 para agentes futuros.
