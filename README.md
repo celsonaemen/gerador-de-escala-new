@@ -23,6 +23,12 @@ npm run dev
 
 Acesse o endereço local apresentado pelo Vite (normalmente http://localhost:5173).
 
+## Versão inicial
+
+**JardinAi 40 — Frontend 100.0.0** é a baseline inicial de desenvolvimento, não uma release de produção. Ela identifica a primeira versão controlada da interface Web.
+
+Consulte [CHANGELOG.md](CHANGELOG.md) para o histórico de versões.
+
 ## Estado atual
 
 A interface inicial contém dados demonstrativos e ainda não está conectada ao banco de dados. O motor de geração automática, autenticação, portal do motorista, importação OneDrive e integrações futuras estão documentados, mas ainda precisam ser implementados.
