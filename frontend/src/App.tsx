@@ -10,13 +10,7 @@ import {
 type Page = "Dashboard" | "Motoristas" | "Linhas e rotas" | "Escalas" | "Folgas" | "Banco de horas" | "Relatórios" | "Configurações";
 type Driver = { id: number; registration: string; name: string; status: "Ativo" | "Inativo"; base: string; hours: string };
 
-const initialDrivers: Driver[] = [
-  { id: 1, registration: "00421", name: "Carlos Henrique", status: "Ativo", base: "Realeza", hours: "+08h 20m" },
-  { id: 2, registration: "00438", name: "Marcos Antônio", status: "Ativo", base: "Realeza", hours: "-02h 10m" },
-  { id: 3, registration: "00452", name: "Roberto Silva", status: "Ativo", base: "Realeza", hours: "+04h 35m" },
-  { id: 4, registration: "00467", name: "André Luiz", status: "Ativo", base: "Realeza", hours: "+01h 15m" },
-  { id: 5, registration: "00479", name: "Paulo Sérgio", status: "Inativo", base: "Realeza", hours: "+12h 00m" },
-];
+const initialDrivers: Driver[] = [];
 
 const navigation: { label: Page; icon: typeof LayoutDashboard; section: string }[] = [
   { label: "Dashboard", icon: LayoutDashboard, section: "VISÃO GERAL" },
@@ -67,14 +61,14 @@ function App() {
     setNewName("");
     setNewRegistration("");
     setShowModal(false);
-    notify("Motorista adicionado à demonstração.");
+    notify("Motorista cadastrado.");
   };
 
   const toggleDriver = (id: number) => {
     setDrivers((current) => current.map((driver) => driver.id === id
       ? { ...driver, status: driver.status === "Ativo" ? "Inativo" : "Ativo" }
       : driver));
-    notify("Situação atualizada na demonstração.");
+    notify("Situação do motorista atualizada.");
   };
 
   const activeDrivers = drivers.filter((driver) => driver.status === "Ativo").length;
@@ -97,7 +91,6 @@ function App() {
               {item.section !== previous?.section && <div className="nav-section">{item.section}</div>}
               <button className={`nav-item ${page === item.label ? "active" : ""}`} onClick={() => { setPage(item.label); setMobileNav(false); setQuery(""); }}>
                 <Icon size={18} strokeWidth={1.9}/><span>{item.label}</span>
-                {item.label === "Escalas" && <span className="nav-count">12</span>}
               </button>
             </div>;
           })}
@@ -105,7 +98,7 @@ function App() {
         <div className="sidebar-bottom">
           <div className="support-card">
             <div className="support-icon"><ShieldCheck size={17}/></div>
-            <div><strong>Ambiente de desenvolvimento</strong><span>Dados demonstrativos</span></div>
+            <div><strong>Ambiente de desenvolvimento</strong><span>Sem dados fictícios</span></div>
           </div>
           <div className="profile">
             <div className="avatar">AD</div>
@@ -205,10 +198,10 @@ function DriversPage({ drivers, query, setQuery, onAdd, onToggle }: { drivers: D
     <PageHeading eyebrow="CADASTROS / OPERAÇÃO" title="Motoristas" description="Gerencie os profissionais vinculados à operação." action={<button className="button button-primary" onClick={onAdd}><Plus size={17}/> Novo motorista</button>} />
     <div className="mini-stats"><div><span>Total nesta visualização</span><strong>{drivers.length}</strong></div><div><span>Ativos</span><strong>{active}</strong></div><div><span>Inativos</span><strong>{drivers.length - active}</strong></div><div><span>Identificador</span><strong>Matrícula única</strong></div></div>
     <section className="panel table-panel">
-      <div className="table-toolbar"><div><h2>Cadastro de motoristas</h2><p>Dados demonstrativos para validação da interface.</p></div><div className="table-tools"><div className="search-box"><Search size={16}/><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Buscar nome ou matrícula"/></div><button className="button button-outline button-small"><Filter size={15}/> Filtros</button></div></div>
+      <div className="table-toolbar"><div><h2>Cadastro de motoristas</h2><p>Cadastre ou importe os motoristas da operação.</p></div><div className="table-tools"><div className="search-box"><Search size={16}/><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Buscar nome ou matrícula"/></div><button className="button button-outline button-small"><Filter size={15}/> Filtros</button></div></div>
       <div className="table-scroll"><table><thead><tr><th>MOTORISTA</th><th>MATRÍCULA</th><th>UNIDADE</th><th>BANCO DE HORAS</th><th>SITUAÇÃO</th><th></th></tr></thead><tbody>
         {drivers.map((driver) => <tr key={driver.id}><td><div className="driver-cell"><div className="avatar table-avatar">{driver.name.split(" ").map((part) => part[0]).slice(0,2).join("")}</div><strong>{driver.name}</strong></div></td><td className="mono">{driver.registration}</td><td><span className="location-cell"><MapPin size={14}/> {driver.base}</span></td><td className={driver.hours.startsWith("-") ? "negative-hours" : "positive-hours"}>{driver.hours}</td><td><span className={`status-pill ${driver.status === "Ativo" ? "status-active" : "status-inactive"}`}><i/>{driver.status}</span></td><td><button className="row-action" title={driver.status === "Ativo" ? "Desativar motorista" : "Reativar motorista"} onClick={() => onToggle(driver.id)}><MoreHorizontal size={19}/></button></td></tr>)}
-        {drivers.length === 0 && <tr><td colSpan={6}><div className="no-results">Nenhum motorista encontrado.</div></td></tr>}
+        {drivers.length === 0 && <tr><td colSpan={6}><div className="no-results">{query ? "Nenhum motorista encontrado para esta busca." : "Nenhum motorista cadastrado ainda. Clique em \"Novo motorista\" para adicionar."}</div></td></tr>}
       </tbody></table></div>
       <div className="table-footer"><span>Exibindo {drivers.length} registro(s)</span><span>O histórico de motoristas inativos será preservado.</span></div>
     </section>

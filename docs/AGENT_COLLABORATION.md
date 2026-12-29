@@ -91,6 +91,25 @@ Quando houver alternativas:
 
 ## 7. Histórico de comunicação
 
+### [2026-12-29 15:48 UTC-03] [Coordenador + CEO Tech + Frontend]
+- **Tipo:** CONCLUÍDO / UPDATE
+- **Tarefa:** Criar branch `jardinai40-dev` a partir de `origin/frontend-jardinai40`, auditar `frontend/`, estruturar plano do MVP e remover dados fictícios de motoristas conforme solicitação do responsável pelo produto.
+- **Arquivos alterados:** `frontend/src/App.tsx`, `docs/AGENT_COLLABORATION.md`.
+- **O que foi feito:**
+  - Criada a branch local `jardinai40-dev` baseada em `origin/frontend-jardinai40`.
+  - Instaladas dependências em `frontend/` e iniciado servidor local Vite (`http://localhost:5173/`).
+  - Auditoria técnica completa de `frontend/` (identificando versão `0.1.0` vs baseline `100.0.0`, `App.tsx` monolítico, `styles.css` minificado, ausência de testes e de separação do Portal do Motorista).
+  - Estruturado plano de MVP em 5 entregas verticais (Supabase/RLS -> Cadastros/Excel -> Motor determinístico -> Revisão/Aprovação/Publicação -> Portal do Motorista OTP).
+  - Removidos todos os motoristas fictícios de `initialDrivers` e o badge fixo `12` de Escalas em `frontend/src/App.tsx`, deixando estado vazio limpo pronto para dados reais.
+- **Decisões confirmadas:** Trabalhar sem dados mockados/fictícios de motoristas na interface, preparando diretamente para dados reais.
+- **Propostas ainda não aprovadas:** Plano de 5 entregas verticais do MVP, modelo de dados inicial no PostgreSQL/Supabase e plano de modularização de `frontend/src/`.
+- **Testes executados e resultados:** `npm run build --prefix frontend` (`tsc -b && vite build`) executado com sucesso (exit code 0, `dist/assets/index-B8HQl2yU.js` gerado em 6.86s). Ainda não há testes unitários/integração configurados.
+- **Riscos/bloqueios:** Persistência (Supabase) ainda não conectada; planilhas Excel reais, regras trabalhistas (`work_rules`), provedor SMS OTP e política de sessão diária ainda aguardam definição humana.
+- **Próximo passo recomendado:** Definir com o responsável pelo produto se iniciamos pela conexão Supabase (Entrega 0 + 1) ou pela análise/importação das planilhas Excel reais, além de aprovar a modularização de `frontend/`.
+- **Agente destinatário (se houver):** Responsável pelo produto / `ceo-tech` / `frontend-engineer`.
+
+---
+
 ### [2026-12-29 15:38 UTC-03] [Agente de documentação]
 - **Tipo:** CONCLUÍDO / UPDATE
 - **Tarefa:** Registrar a baseline inicial de versão do JardinAi 40.
