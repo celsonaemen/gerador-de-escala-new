@@ -6,6 +6,13 @@ Este repositório contém o projeto JardinAi 40. Antes de propor ou alterar cód
 2. [Arquitetura e decisões](docs/ARCHITECTURE.md)
 3. [Protocolo de colaboração entre agentes](docs/AGENT_COLLABORATION.md)
 
+## Baseline de versão
+
+- A baseline inicial é **JardinAi 40 — Frontend 100.0.0**.
+- Essa identificação é de desenvolvimento e não representa release de produção ou sistema operacionalmente pronto.
+- Antes de afirmar que uma versão está concluída, verificar build, testes e critérios de aceite; registrar o que foi realmente executado.
+- Consultar e atualizar `CHANGELOG.md` em mudanças relevantes de versão.
+
 ## Regras obrigatórias
 
 - O produto é uma aplicação para **uma única empresa**, não um SaaS multiempresa.
