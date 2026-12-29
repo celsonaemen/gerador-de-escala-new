@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { BellRing, CalendarDays, CheckCircle2, Clock3, LogOut, MapPin, Radio, Route, ShieldCheck } from "lucide-react";
+import { BellRing, CalendarDays, CheckCircle2, Clock3, LogOut, MapPin, Route, ShieldCheck } from "lucide-react";
 
 type PublishedShift = {
   id: string;
@@ -93,13 +93,6 @@ export function DriverPortalPage() {
                 />
               </label>
 
-              <div className="driver-auth-note">
-                <ShieldCheck size={16} />
-                <span>
-                  A verificação por código (OTP) no celular cadastrado será ativada quando o banco e o provedor estiverem conectados.
-                </span>
-              </div>
-
               <button type="submit" className="driver-primary-btn">
                 Acessar minha escala
               </button>
@@ -113,24 +106,10 @@ export function DriverPortalPage() {
                 <h1>{sessionDriver.name}</h1>
                 <span className="driver-identity-reg">Matrícula: {sessionDriver.registration}</span>
               </div>
-              <div className="driver-realtime-pill" title="Atualização automática quando conectado ao backend">
-                <Radio size={14} />
-                <span>Tempo real</span>
-              </div>
-            </div>
-
-            <div className="driver-rule-banner">
-              <BellRing size={18} />
-              <div>
-                <strong>Aviso automático de escala (2 horas antes)</strong>
-                <span>
-                  Mais de 2h antes do horário: escala exibida normalmente. Com menos de 2h para o início: o status muda para <strong>ESCALADO</strong> com notificação.
-                </span>
-              </div>
             </div>
 
             <div className="driver-section-head">
-              <h2>Minha escala publicada</h2>
+              <h2>Minha escala</h2>
             </div>
 
             {shifts.length === 0 ? (
