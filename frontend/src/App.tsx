@@ -1,11 +1,10 @@
 import { useMemo, useState } from "react";
 import {
-  Activity, AlertTriangle, ArrowDownRight, ArrowRight, ArrowUpRight,
+  Activity, AlertTriangle, ArrowRight,
   Bell, BusFront, CalendarDays, CalendarOff, Check, ChevronDown,
   ChevronLeft, ChevronRight, Clock3, Download, FileBarChart2, Filter,
   LayoutDashboard, Menu, MoreHorizontal, Plus, Search, Settings,
-  ShieldCheck, SlidersHorizontal, Users, X, Route, MapPin, UserRound,
-  Wallet, Zap
+  ShieldCheck, SlidersHorizontal, Users, X, Route, MapPin, Zap
 } from "lucide-react";
 
 type Page = "Dashboard" | "Motoristas" | "Linhas e rotas" | "Escalas" | "Folgas" | "Banco de horas" | "Relatórios" | "Configurações";
