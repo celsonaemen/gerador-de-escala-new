@@ -8,6 +8,38 @@ Este documento descreve as decisões já tomadas, as propostas técnicas preferi
 
 ---
 
+## Linha de base do produto — 100.0.0
+
+**Identificador:** JardinAi 40 — Frontend 100.0.0  
+**Classificação:** baseline inicial de desenvolvimento (não é release de produção).  
+**Escopo:** primeira versão da interface Web administrativa, com navegação e componentes visuais iniciais.  
+**Estado:** interface demonstrativa; ainda não integrada a banco real, autenticação, motor de escalas ou portal autenticado do motorista.
+
+### Critério desta versão
+
+A versão 100.0.0 identifica o ponto inicial controlado a partir do qual o desenvolvimento será organizado. Ela não significa que o sistema completo esteja funcional ou pronto para uso operacional. Dados apresentados na interface devem ser tratados como demonstrativos até validação e integração com fontes autorizadas.
+
+### Limites conhecidos
+
+- Frontend React + TypeScript + Vite existente em `frontend/`.
+- Há telas/componentes iniciais e dados demonstrativos.
+- Persistência Supabase/PostgreSQL ainda não conectada.
+- Autenticação e autorização ainda não implementadas.
+- Portal do motorista ainda não está implementado como fluxo autenticado.
+- Motor determinístico de geração de escalas ainda não implementado.
+- Importação OneDrive/Excel ainda não implementada.
+- Integrações externas e LM Studio permanecem futuras.
+
+### Regra de versionamento daqui em diante
+
+- Manter `100.0.0` como identificação da baseline inicial.
+- Não declarar uma versão como pronta sem verificar código, build, testes e critérios de aceite.
+- Registrar mudanças relevantes no changelog e atualizar os documentos afetados.
+- Distinguir versão de interface, versão do produto e status de implantação; não chamar baseline de produção.
+- A próxima versão deve ser definida quando houver um incremento funcional verificável e critérios de aceite aprovados.
+
+---
+
 ## 1. Decisões confirmadas
 
 | Tema | Decisão |
