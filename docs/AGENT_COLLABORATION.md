@@ -101,7 +101,8 @@ Quando houver alternativas:
   - Preparada estrutura visual de status **Programada** (> 2h) vs **ESCALADO** (< 2h) e indicador de atualização em tempo real, sem dados mockados.
 - **Decisões confirmadas:**
   - Gerente e Auxiliares de Tráfego compartilham a mesma tela operacional por enquanto.
-  - Portal do Motorista exibe exclusivamente a própria escala publicada (sem horas trabalhadas, sem dados de outros motoristas).
+  - Portal do Motorista exibe exclusivamente a própria escala publicada (sem horas trabalhadas, sem dados de outros motoristas, sem avisos técnicos internos na tela).
+  - Campos principais obrigatórios na escala do motorista: **horário**, **número do veículo (ônibus)** e **placa do veículo** (além de trecho e ponto de rendição).
   - Atualização em tempo real da escala publicada e mudança de status/notificação para **"ESCALADO"** quando faltar menos de 2 horas para o horário da escala.
 - **Propostas ainda não aprovadas:** Uso de PWA + Web Push Notification para notificar com o celular bloqueado/app fechado (versus SMS/WhatsApp pago).
 - **Testes executados e resultados:** `npm run build --prefix frontend` (`tsc -b && vite build`) executado com sucesso (exit code 0, `✓ built in 6.02s`).

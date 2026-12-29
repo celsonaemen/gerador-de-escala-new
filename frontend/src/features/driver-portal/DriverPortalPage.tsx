@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { BellRing, CalendarDays, CheckCircle2, Clock3, LogOut, MapPin, Route, ShieldCheck } from "lucide-react";
+import { BellRing, BusFront, CalendarDays, CheckCircle2, Clock3, LogOut, MapPin, Route, ShieldCheck } from "lucide-react";
 
 type PublishedShift = {
   id: string;
@@ -7,6 +7,8 @@ type PublishedShift = {
   presentationTime: string;
   startTime: string;
   endTime: string;
+  vehicleNumber: string;
+  vehiclePlate: string;
   segment: string;
   handoffPoint: string;
   startsInMinutes: number;
@@ -145,7 +147,11 @@ export function DriverPortalPage() {
                         </div>
                         <div>
                           <Clock3 size={15} />
-                          <span>Jornada: <strong>{shift.startTime} – {shift.endTime}</strong></span>
+                          <span>Horário: <strong>{shift.startTime} – {shift.endTime}</strong></span>
+                        </div>
+                        <div>
+                          <BusFront size={15} />
+                          <span>Veículo: <strong>{shift.vehicleNumber}</strong> • Placa: <strong>{shift.vehiclePlate}</strong></span>
                         </div>
                         <div>
                           <MapPin size={15} />
