@@ -91,6 +91,26 @@ Quando houver alternativas:
 
 ## 7. Histórico de comunicação
 
+### [2026-12-29 16:00 UTC-03] [Coordenador + Frontend]
+- **Tipo:** CONCLUÍDO / UPDATE
+- **Tarefa:** Separar a tela de Gerente / Auxiliar de Tráfego (`/`) do Portal do Motorista (`/motorista`) sem dados mockados e documentar a regra de atualização em tempo real + notificação "ESCALADO" (< 2h).
+- **Arquivos alterados:** `frontend/src/App.tsx`, `frontend/src/main.tsx`, `frontend/src/features/driver-portal/DriverPortalPage.tsx`, `frontend/src/styles/driver-portal.css`, `docs/AGENT_COLLABORATION.md`.
+- **O que foi feito:**
+  - Criado `DriverPortalPage.tsx` e `driver-portal.css` (mobile-first) acessíveis exclusivamente em `/motorista`, sem expor sidebar, horas trabalhadas, banco de horas ou dados de terceiros.
+  - Identificada a área administrativa (`/`) para Gerente e Auxiliar de Tráfego (mesma tela nesta fase).
+  - Preparada estrutura visual de status **Programada** (> 2h) vs **ESCALADO** (< 2h) e indicador de atualização em tempo real, sem dados mockados.
+- **Decisões confirmadas:**
+  - Gerente e Auxiliares de Tráfego compartilham a mesma tela operacional por enquanto.
+  - Portal do Motorista exibe exclusivamente a própria escala publicada (sem horas trabalhadas, sem dados de outros motoristas).
+  - Atualização em tempo real da escala publicada e mudança de status/notificação para **"ESCALADO"** quando faltar menos de 2 horas para o horário da escala.
+- **Propostas ainda não aprovadas:** Uso de PWA + Web Push Notification para notificar com o celular bloqueado/app fechado (versus SMS/WhatsApp pago).
+- **Testes executados e resultados:** `npm run build --prefix frontend` (`tsc -b && vite build`) executado com sucesso (exit code 0, `✓ built in 6.02s`).
+- **Riscos/bloqueios:** Persistência (Supabase), Supabase Realtime, autenticação OTP e Web Push ainda não conectados.
+- **Próximo passo recomendado:** Aguardar aprovação visual do Portal do Motorista pelo responsável pelo produto e iniciar conexão Supabase ou importação das planilhas Excel reais.
+- **Agente destinatário (se houver):** Responsável pelo produto / `ceo-tech`.
+
+---
+
 ### [2026-12-29 15:48 UTC-03] [Coordenador + CEO Tech + Frontend]
 - **Tipo:** CONCLUÍDO / UPDATE
 - **Tarefa:** Criar branch `jardinai40-dev` a partir de `origin/frontend-jardinai40`, auditar `frontend/`, estruturar plano do MVP e remover dados fictícios de motoristas conforme solicitação do responsável pelo produto.

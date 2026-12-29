@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { DriverPortalPage } from "./features/driver-portal/DriverPortalPage";
 import {
   Activity, AlertTriangle, ArrowRight,
   Bell, BusFront, CalendarDays, CalendarOff, Check, ChevronDown,
@@ -24,6 +25,15 @@ const navigation: { label: Page; icon: typeof LayoutDashboard; section: string }
 ];
 
 function App() {
+  const isDriverPortal = window.location.pathname.startsWith("/motorista");
+  if (isDriverPortal) {
+    return <DriverPortalPage />;
+  }
+
+  return <AdminApp />;
+}
+
+function AdminApp() {
   const [page, setPage] = useState<Page>("Dashboard");
   const [drivers, setDrivers] = useState(initialDrivers);
   const [query, setQuery] = useState("");
@@ -101,8 +111,8 @@ function App() {
             <div><strong>Ambiente de desenvolvimento</strong><span>Sem dados fictícios</span></div>
           </div>
           <div className="profile">
-            <div className="avatar">AD</div>
-            <div className="profile-copy"><strong>Administrador</strong><span>Gestão da operação</span></div>
+            <div className="avatar">GT</div>
+            <div className="profile-copy"><strong>Gerente / Aux. Tráfego</strong><span>Gestão de escalas</span></div>
             <MoreHorizontal size={19} className="muted-icon"/>
           </div>
         </div>

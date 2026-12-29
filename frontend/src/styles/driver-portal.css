@@ -1,0 +1,370 @@
+.driver-portal-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f3f5f2;
+  color: #16241d;
+}
+
+.driver-portal-header {
+  background: #173b2d;
+  color: #ffffff;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px solid #f5c400;
+}
+
+.driver-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.driver-brand-mark {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #176b42;
+  color: #f5c400;
+  display: grid;
+  place-items: center;
+}
+
+.driver-brand-name {
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+}
+
+.driver-brand-name span {
+  color: #f5c400;
+}
+
+.driver-brand-sub {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.driver-logout-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.driver-logout-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.driver-portal-main {
+  flex: 1;
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 24px 16px 32px;
+}
+
+.driver-auth-card,
+.driver-identity-card,
+.driver-empty-card,
+.driver-shift-card {
+  background: #ffffff;
+  border: 1px solid #dfe6e1;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(23, 59, 45, 0.05);
+}
+
+.driver-auth-card {
+  padding: 24px 20px;
+}
+
+.driver-auth-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #e9f4ee;
+  color: #176b42;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.driver-auth-card h1 {
+  margin: 0 0 6px;
+  font-size: 1.4rem;
+  color: #173b2d;
+}
+
+.driver-auth-card p {
+  margin: 0 0 20px;
+  font-size: 0.92rem;
+  color: #4d6156;
+  line-height: 1.5;
+}
+
+.driver-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.driver-auth-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #1f3329;
+}
+
+.driver-auth-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #cad6cf;
+  border-radius: 10px;
+  font-size: 0.98rem;
+  background: #fbfdfb;
+}
+
+.driver-auth-form input:focus {
+  outline: 2px solid #176b42;
+  border-color: #176b42;
+}
+
+.driver-auth-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #f6f9f7;
+  border: 1px solid #e1e9e4;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.8rem;
+  color: #4b5e53;
+  line-height: 1.45;
+}
+
+.driver-auth-note svg {
+  flex-shrink: 0;
+  color: #176b42;
+  margin-top: 2px;
+}
+
+.driver-primary-btn {
+  width: 100%;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #176b42;
+  color: #ffffff;
+  font-size: 0.96rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.driver-primary-btn:hover {
+  background: #135836;
+}
+
+.driver-schedule-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.driver-identity-card {
+  padding: 18px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.driver-identity-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #5c7065;
+}
+
+.driver-identity-card h1 {
+  margin: 2px 0 4px;
+  font-size: 1.25rem;
+  color: #173b2d;
+}
+
+.driver-identity-reg {
+  font-size: 0.86rem;
+  color: #4d6156;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.driver-realtime-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #e9f4ee;
+  color: #176b42;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.driver-rule-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fffbeb;
+  border: 1px solid #f5c400;
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #4b3d06;
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+
+.driver-rule-banner svg {
+  flex-shrink: 0;
+  color: #b78a00;
+  margin-top: 2px;
+}
+
+.driver-rule-banner strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.driver-section-head h2 {
+  margin: 4px 0 0;
+  font-size: 1.02rem;
+  color: #173b2d;
+}
+
+.driver-empty-card {
+  padding: 32px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.driver-empty-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: #eef4f0;
+  color: #176b42;
+  display: grid;
+  place-items: center;
+  margin-bottom: 4px;
+}
+
+.driver-empty-card strong {
+  font-size: 1rem;
+  color: #173b2d;
+}
+
+.driver-empty-card p {
+  margin: 0;
+  max-width: 380px;
+  font-size: 0.88rem;
+  color: #566a5f;
+  line-height: 1.5;
+}
+
+.driver-shift-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.driver-shift-card {
+  padding: 16px;
+}
+
+.driver-shift-card.is-escalado {
+  border: 2px solid #f5c400;
+  background: #fffdf5;
+}
+
+.driver-shift-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.driver-shift-date {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #4d6156;
+}
+
+.driver-shift-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.badge-normal {
+  background: #e9f4ee;
+  color: #176b42;
+}
+
+.badge-escalado {
+  background: #f5c400;
+  color: #173b2d;
+}
+
+.driver-shift-segment {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #173b2d;
+  margin-bottom: 10px;
+}
+
+.driver-shift-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  color: #42554a;
+}
+
+.driver-shift-meta > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.driver-portal-footer {
+  padding: 14px 20px;
+  border-top: 1px solid #dfe6e1;
+  background: #ffffff;
+  font-size: 0.78rem;
+  color: #5c7065;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
