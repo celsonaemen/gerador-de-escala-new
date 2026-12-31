@@ -1,17 +1,31 @@
 import { useMemo, useState } from "react";
 import { DriverPortalPage } from "./features/driver-portal/DriverPortalPage";
+import { RoutesPage } from "./features/routes/RoutesPage";
+import { SchedulesPage } from "./features/schedules/SchedulesPage";
+import anttLinesData from "./data/anttLines2026.json";
 import {
-  Activity, AlertTriangle, ArrowRight,
-  Bell, BusFront, CalendarDays, CalendarOff, Check, ChevronDown,
-  ChevronLeft, ChevronRight, Clock3, Download, FileBarChart2, Filter,
+  AlertTriangle, ArrowRight,
+  Bell, CalendarDays, CalendarOff, Check, ChevronDown,
+  ChevronRight, Clock3, FileBarChart2, Filter,
   LayoutDashboard, Menu, MoreHorizontal, Plus, Search, Settings,
-  ShieldCheck, SlidersHorizontal, Users, X, Route, MapPin, Zap
+  ShieldCheck, Users, X, Route, MapPin, Zap
 } from "lucide-react";
 
 type Page = "Dashboard" | "Motoristas" | "Linhas e rotas" | "Escalas" | "Folgas" | "Banco de horas" | "Relatórios" | "Configurações";
 type Driver = { id: number; registration: string; name: string; status: "Ativo" | "Inativo"; base: string; hours: string };
 
-const initialDrivers: Driver[] = [];
+const initialDrivers: Driver[] = [
+  { id: 1, registration: "12345678", name: "Celso Naemen Silva Junior", status: "Ativo", base: "Realeza", hours: "00h 00m" },
+];
+
+const activeSchedule = {
+  route: "Realeza x Belo Horizonte",
+  time: "13:30",
+  vehicleNumber: "217260",
+  driverName: "Celso Naemen Silva Junior",
+  driverRegistration: "12345678",
+  status: "Publicada",
+};
 
 const navigation: { label: Page; icon: typeof LayoutDashboard; section: string }[] = [
   { label: "Dashboard", icon: LayoutDashboard, section: "VISÃO GERAL" },
@@ -88,7 +102,9 @@ function AdminApp() {
       {mobileNav && <button className="mobile-scrim" aria-label="Fechar menu" onClick={() => setMobileNav(false)} />}
       <aside className={`sidebar ${mobileNav ? "sidebar-open" : ""}`}>
         <div className="brand">
-          <div className="brand-mark"><Route size={22} strokeWidth={2.4} /></div>
+          <div className="brand-mark" style={{ background: "#FEDC01", padding: 0, overflow: "hidden" }}>
+            <img src="/images/logogontijo.png" alt="Logo Gontijo" style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+          </div>
           <div><div className="brand-name">JardinAi <span>40</span></div><div className="brand-caption">GESTÃO OPERACIONAL</div></div>
           <button className="icon-button sidebar-close" onClick={() => setMobileNav(false)} aria-label="Fechar menu"><X size={18}/></button>
         </div>
@@ -111,8 +127,8 @@ function AdminApp() {
             <div><strong>Ambiente de desenvolvimento</strong><span>Sem dados fictícios</span></div>
           </div>
           <div className="profile">
-            <div className="avatar">GT</div>
-            <div className="profile-copy"><strong>Gerente / Aux. Tráfego</strong><span>Gestão de escalas</span></div>
+            <div className="avatar">CN</div>
+            <div className="profile-copy"><strong>Celso Naemen Silva Junior</strong><span>Gerente · Aux. Tráfego</span></div>
             <MoreHorizontal size={19} className="muted-icon"/>
           </div>
         </div>
@@ -128,7 +144,7 @@ function AdminApp() {
             <div className="environment"><span/> AMBIENTE LOCAL</div>
             <button className="icon-button notification-button" aria-label="Notificações" onClick={() => notify("Nenhuma notificação nova.")}><Bell size={18}/><i/></button>
             <div className="topbar-divider"/>
-            <div className="user-mini"><div className="avatar small">AD</div><ChevronDown size={15}/></div>
+            <div className="user-mini"><div className="avatar small">CN</div><ChevronDown size={15}/></div>
           </div>
         </header>
 
@@ -166,18 +182,41 @@ function PageHeading({ eyebrow, title, description, action }: { eyebrow: string;
 function Dashboard({ activeDrivers, totalDrivers, onNavigate }: { activeDrivers: number; totalDrivers: number; onNavigate: (page: Page) => void }) {
   return <>
     <PageHeading eyebrow="TERÇA-FEIRA, 29 DE DEZEMBRO" title="Visão geral" description="Acompanhe os principais indicadores da operação." action={<button className="button button-outline" onClick={() => onNavigate("Escalas")}><CalendarDays size={16}/> Ver escalas</button>} />
-    <div className="welcome-strip"><div className="welcome-symbol"><Activity size={21}/></div><div><strong>Central de operações</strong><span>Unidade inicial: Realeza · MG</span></div><div className="welcome-status"><span/> Sistema em desenvolvimento</div></div>
+    <div className="welcome-strip" style={{ gap: 16 }}>
+      <img
+        src="/images/fotojardineira1970.png"
+        alt="Jardineira 1970 — Referência histórica"
+        style={{ height: 64, width: "auto", aspectRatio: "16 / 9", objectFit: "contain", background: "#FEDC01", borderRadius: 10, flexShrink: 0, display: "block" }}
+      />
+      <div><strong>Central de operações</strong><span>Unidade inicial: Realeza · MG</span></div>
+      <div className="welcome-status"><span/> Sistema em desenvolvimento</div>
+    </div>
     <div className="section-title-row"><h2>Indicadores da operação</h2><span>VISÃO GERAL</span></div>
     <div className="stats-grid">
-      <StatCard label="Motoristas ativos" value={String(activeDrivers)} helper={`${totalDrivers} cadastrados no total`} icon={<Users size={19}/>} trend="Operação" />
-      <StatCard label="Linhas cadastradas" value="—" helper="Aguardando importação" icon={<Route size={19}/>} trend="Catálogo" />
-      <StatCard label="Jornadas programadas" value="—" helper="Nenhuma escala publicada" icon={<CalendarDays size={19}/>} trend="Agenda" />
-      <StatCard label="Rotas descobertas" value="—" helper="Aguardando dados operacionais" icon={<AlertTriangle size={19}/>} trend="Atenção" warning />
+      <StatCard label="Motoristas ativos" value={String(activeDrivers)} helper={`${totalDrivers} cadastrado(s) no total`} icon={<Users size={19}/>} trend="Operação" />
+      <StatCard label="Linhas cadastradas" value={String(anttLinesData.length)} helper="Catálogo ANTT 2026 (161 trajetos)" icon={<Route size={19}/>} trend="Catálogo" />
+      <StatCard label="Jornadas programadas" value="1" helper="Saída às 13:30 · Ônibus 217260" icon={<CalendarDays size={19}/>} trend="Publicada" />
+      <StatCard label="Rotas descobertas" value="0" helper="Cobertura completa" icon={<AlertTriangle size={19}/>} trend="OK" />
     </div>
     <div className="dashboard-grid">
       <section className="panel schedule-panel">
         <div className="panel-heading"><div><h2>Programação operacional</h2><p>Resumo das próximas jornadas</p></div><button className="text-button" onClick={() => onNavigate("Escalas")}>Ver escalas <ArrowRight size={15}/></button></div>
-        <div className="empty-state"><div className="empty-icon"><CalendarDays size={24}/></div><strong>Nenhuma jornada cadastrada</strong><span>As jornadas e alocações aparecerão aqui após o cadastro.</span><button className="button button-primary button-small" onClick={() => onNavigate("Escalas")}><Plus size={15}/> Acessar escalas</button></div>
+        <div className="table-scroll">
+          <table>
+            <thead>
+              <tr><th>LINHA / TRECHO</th><th>HORÁRIO</th><th>ÔNIBUS</th><th>MOTORISTA</th><th>SITUAÇÃO</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>{activeSchedule.route}</strong></td>
+                <td className="mono">{activeSchedule.time}</td>
+                <td className="mono">{activeSchedule.vehicleNumber}</td>
+                <td>{activeSchedule.driverName} <span className="mono">({activeSchedule.driverRegistration})</span></td>
+                <td><span className="status-pill status-active"><i/>{activeSchedule.status}</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
       <section className="panel attention-panel">
         <div className="panel-heading"><div><h2>Pontos de atenção</h2><p>Alertas que exigem acompanhamento</p></div><span className="panel-icon"><Zap size={17}/></span></div>
@@ -215,23 +254,6 @@ function DriversPage({ drivers, query, setQuery, onAdd, onToggle }: { drivers: D
       </tbody></table></div>
       <div className="table-footer"><span>Exibindo {drivers.length} registro(s)</span><span>O histórico de motoristas inativos será preservado.</span></div>
     </section>
-  </>;
-}
-
-function RoutesPage() {
-  return <>
-    <PageHeading eyebrow="CADASTROS / OPERAÇÃO" title="Linhas e rotas" description="Catálogo de linhas comerciais, trechos e pontos de rendição." action={<button className="button button-primary" onClick={() => window.alert("Cadastro de linhas será implementado na próxima etapa.")}><Plus size={17}/> Nova linha</button>} />
-    <div className="info-banner"><BusFront size={19}/><div><strong>Catálogo nacional de linhas</strong><span>A estrutura permitirá cadastrar linhas de todo o Brasil, mantendo Realeza–MG como unidade inicial de operação.</span></div></div>
-    <div className="route-cards"><div className="panel route-placeholder"><div className="route-card-icon"><Route size={21}/></div><span className="eyebrow">LINHAS COMERCIAIS</span><strong>Cadastro de linhas</strong><p>Origem, destino, prefixo, itinerário e situação da linha.</p></div><div className="panel route-placeholder"><div className="route-card-icon"><MapPin size={21}/></div><span className="eyebrow">TRECHOS OPERACIONAIS</span><strong>Trechos e rendições</strong><p>Segmentos percorridos por diferentes motoristas e pontos de troca.</p></div><div className="panel route-placeholder"><div className="route-card-icon"><Clock3 size={21}/></div><span className="eyebrow">HORÁRIOS</span><strong>Jornadas e partidas</strong><p>Horários previstos, dias de operação e duração estimada.</p></div></div>
-    <section className="panel empty-catalog"><div className="empty-icon"><Route size={24}/></div><strong>Nenhuma linha importada</strong><span>O catálogo será preenchido por cadastro manual ou importação validada de dados.</span><button className="button button-outline button-small"><Download size={15}/> Preparar importação Excel</button></section>
-  </>;
-}
-
-function SchedulesPage() {
-  return <>
-    <PageHeading eyebrow="OPERAÇÃO / PLANEJAMENTO" title="Escalas" description="Organize jornadas, alocações e cobertura das linhas." action={<button className="button button-primary" onClick={() => window.alert("O construtor de escalas será desenvolvido na próxima etapa.")}><Plus size={17}/> Nova escala</button>} />
-    <div className="schedule-filters"><button className="date-switch"><ChevronLeft size={16}/> Dezembro 2026 <ChevronRight size={16}/></button><div className="filter-label"><SlidersHorizontal size={15}/> Visualização mensal</div></div>
-    <section className="panel empty-catalog schedule-empty"><div className="empty-icon"><CalendarDays size={24}/></div><strong>Planejamento ainda não iniciado</strong><span>Cadastre linhas, trechos e jornadas para começar a montar as escalas.</span><div className="empty-hint"><Check size={15}/> Motoristas e matrículas terão vínculo permanente com o histórico.</div></section>
   </>;
 }
 

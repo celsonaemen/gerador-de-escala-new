@@ -91,6 +91,24 @@ Quando houver alternativas:
 
 ## 7. Histórico de comunicação
 
+### [2026-12-31 20:10 UTC-03] [Coordenador + CEO Tech + Frontend + QA]
+- **Tipo:** CONCLUÍDO / HANDOFF
+- **Tarefa:** Integrar Supabase (Auth OTP por e-mail + RLS + Realtime), importar catálogo oficial das 191 linhas ANTT 2026, aplicar identidade visual Gontijo (tokens + logo + Jardineira 1970), executar auditoria de QA e corrigir bugs P0/P1/P2 antes do push na branch `jardinai40-dev`.
+- **Arquivos alterados:** `.gitignore`, `frontend/index.html`, `frontend/package.json`, `frontend/package-lock.json`, `frontend/public/images/*`, `frontend/src/App.tsx`, `frontend/src/main.tsx`, `frontend/src/vite-env.d.ts`, `frontend/src/data/anttLines2026.json`, `frontend/src/features/driver-portal/DriverPortalPage.tsx`, `frontend/src/features/routes/RoutesPage.tsx`, `frontend/src/features/schedules/SchedulesPage.tsx`, `frontend/src/lib/supabase/client.ts`, `frontend/src/styles/tokens.css`, `frontend/src/styles/driver-portal.css`, `supabase/migrations/001..004*.sql`, `docs/AGENT_COLLABORATION.md`.
+- **O que foi feito:**
+  - Configurado `.gitignore` protegendo `.env.local`, `frontend/.env.local` e artefatos de build.
+  - Criado schema inicial no Supabase (`001`), importação das 191 linhas ANTT 2026 (`002`), vínculo automático de perfil (`003`, sanitizado sem e-mail pessoal) e correções de QA P0/P1 (`004`).
+  - Integrado Portal do Motorista (`/motorista`) ao Supabase Auth (OTP por e-mail 100% gratuito), Realtime, regra das 2h (`0..120 min` = ESCALADO, `< 0` = Encerrada), limpeza no logout e leitura de `handoff_points`.
+  - Integrada tela de Escalas (`SchedulesPage.tsx`) ao Supabase com login staff, cadastro de locais de rendição/veículos e fluxo `DRAFT` -> `PUBLISHED`.
+  - Importadas todas as 191 linhas oficiais ANTT 2026 na tela `RoutesPage.tsx` e aplicadas logo e imagem histórica da Jardineira 1970 com enquadramento ajustado.
+- **Decisões confirmadas:** Autenticação do motorista por código OTP via e-mail (custo zero); paleta oficial `#018718` / `#FEDC01` / `#006B41`; exibição obrigatória de horário, número do veículo, placa e local de rendição.
+- **Testes executados e resultados:** `tsc -p frontend/tsconfig.json --noEmit` passou com exit code 0 (0 erros); endpoint `/auth/v1/otp` verificado com `STATUS=200 OK` (3.4s); assets `/images/logogontijo.png` e `/images/fotojardineira1970.png` verificados com HTTP 200.
+- **Riscos/bloqueios:** Aplicar migration `004` e `002` no SQL Editor do Supabase; conectar `DriversPage` diretamente à tabela `public.drivers`; motor determinístico de geração automática ainda pendente das regras trabalhistas finais (`work_rules`).
+- **Próximo passo recomendado:** Executar migration `004` no Supabase, conectar `DriversPage` ao Supabase e iniciar o motor determinístico de escalas.
+- **Agente destinatário (se houver):** Próximo agente de backend/frontend.
+
+---
+
 ### [2026-12-29 16:00 UTC-03] [Coordenador + Frontend]
 - **Tipo:** CONCLUÍDO / UPDATE
 - **Tarefa:** Separar a tela de Gerente / Auxiliar de Tráfego (`/`) do Portal do Motorista (`/motorista`) sem dados mockados e documentar a regra de atualização em tempo real + notificação "ESCALADO" (< 2h).

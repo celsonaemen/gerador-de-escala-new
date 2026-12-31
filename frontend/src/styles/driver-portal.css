@@ -2,86 +2,113 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: #f3f5f2;
-  color: #16241d;
+  background: var(--color-background, #f5f5f5);
+  color: var(--color-text-primary, #0a0a0a);
+  font-family: "DM Sans", "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 .driver-portal-header {
-  background: #173b2d;
-  color: #ffffff;
-  padding: 14px 20px;
+  background: var(--color-surface, #ffffff);
+  color: var(--color-text-primary, #0a0a0a);
+  padding: 14px 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 3px solid #f5c400;
+  border-bottom: 4px solid var(--color-secondary, #fedc01);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
 }
 
 .driver-brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
-.driver-brand-mark {
-  width: 38px;
-  height: 38px;
+.driver-brand-logo-wrap {
+  width: 42px;
+  height: 42px;
   border-radius: 10px;
-  background: #176b42;
-  color: #f5c400;
+  background: var(--color-secondary, #fedc01);
+  overflow: hidden;
   display: grid;
   place-items: center;
+  flex-shrink: 0;
+}
+
+.driver-brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.driver-hero-banner {
+  margin: -24px -20px 18px;
+  background: var(--color-secondary, #fedc01);
+  overflow: hidden;
+  border-radius: 15px 15px 0 0;
+}
+
+.driver-hero-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  display: block;
 }
 
 .driver-brand-name {
   font-weight: 800;
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   letter-spacing: -0.02em;
+  color: var(--color-brand-dark, #006b41);
 }
 
 .driver-brand-name span {
-  color: #f5c400;
+  color: var(--color-primary, #018718);
 }
 
 .driver-brand-sub {
   font-size: 0.7rem;
+  font-weight: 700;
   letter-spacing: 0.08em;
-  color: rgba(255, 255, 255, 0.78);
+  color: var(--color-text-secondary, #686868);
 }
 
 .driver-logout-btn {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: rgba(255, 255, 255, 0.12);
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 8px;
+  background: var(--color-background, #f5f5f5);
+  color: var(--color-text-primary, #0a0a0a);
+  border: 1px solid var(--color-border, #d9d9d9);
+  border-radius: var(--radius-button, 12px);
   padding: 8px 12px;
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
 }
 
 .driver-logout-btn:hover {
-  background: rgba(255, 255, 255, 0.2);
+  background: #ebebeb;
 }
 
 .driver-portal-main {
   flex: 1;
   width: 100%;
-  max-width: 540px;
+  max-width: 520px;
   margin: 0 auto;
-  padding: 24px 16px 32px;
+  padding: 20px 16px 32px;
 }
 
 .driver-auth-card,
 .driver-identity-card,
 .driver-empty-card,
 .driver-shift-card {
-  background: #ffffff;
-  border: 1px solid #dfe6e1;
-  border-radius: 14px;
-  box-shadow: 0 4px 16px rgba(23, 59, 45, 0.05);
+  background: var(--color-surface, #ffffff);
+  border: 1px solid var(--color-border, #d9d9d9);
+  border-radius: var(--radius-card, 16px);
+  box-shadow: 0 6px 20px rgba(10, 10, 10, 0.06);
 }
 
 .driver-auth-card {
@@ -92,25 +119,26 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: #e9f4ee;
-  color: #176b42;
+  background: #e9f7ec;
+  color: var(--color-brand-dark, #006b41);
   font-size: 0.78rem;
   font-weight: 700;
-  padding: 5px 10px;
+  padding: 5px 12px;
   border-radius: 999px;
   margin-bottom: 12px;
 }
 
 .driver-auth-card h1 {
   margin: 0 0 6px;
-  font-size: 1.4rem;
-  color: #173b2d;
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: var(--color-text-primary, #0a0a0a);
 }
 
 .driver-auth-card p {
-  margin: 0 0 20px;
+  margin: 0 0 18px;
   font-size: 0.92rem;
-  color: #4d6156;
+  color: var(--color-text-secondary, #686868);
   line-height: 1.5;
 }
 
@@ -125,58 +153,79 @@
   flex-direction: column;
   gap: 6px;
   font-size: 0.86rem;
-  font-weight: 600;
-  color: #1f3329;
+  font-weight: 700;
+  color: var(--color-text-primary, #0a0a0a);
 }
 
 .driver-auth-form input {
   width: 100%;
+  min-height: var(--button-height, 48px);
   box-sizing: border-box;
   padding: 12px 14px;
-  border: 1px solid #cad6cf;
-  border-radius: 10px;
+  border: 1px solid var(--color-border, #d9d9d9);
+  border-radius: var(--radius-button, 12px);
   font-size: 0.98rem;
-  background: #fbfdfb;
+  background: var(--color-surface, #ffffff);
+  color: var(--color-text-primary, #0a0a0a);
 }
 
 .driver-auth-form input:focus {
-  outline: 2px solid #176b42;
-  border-color: #176b42;
-}
-
-.driver-auth-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  background: #f6f9f7;
-  border: 1px solid #e1e9e4;
-  border-radius: 10px;
-  padding: 10px 12px;
-  font-size: 0.8rem;
-  color: #4b5e53;
-  line-height: 1.45;
-}
-
-.driver-auth-note svg {
-  flex-shrink: 0;
-  color: #176b42;
-  margin-top: 2px;
+  outline: 2px solid var(--color-primary, #018718);
+  border-color: var(--color-primary, #018718);
 }
 
 .driver-primary-btn {
   width: 100%;
-  padding: 13px 16px;
+  min-height: var(--button-height, 48px);
+  padding: 12px 16px;
   border: none;
-  border-radius: 10px;
-  background: #176b42;
-  color: #ffffff;
+  border-radius: var(--radius-button, 12px);
+  background: var(--color-primary, #018718);
+  color: var(--color-surface, #ffffff);
   font-size: 0.96rem;
   font-weight: 700;
   cursor: pointer;
 }
 
 .driver-primary-btn:hover {
-  background: #135836;
+  background: var(--color-brand-dark, #006b41);
+}
+
+.driver-primary-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.driver-secondary-btn {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--color-border, #d9d9d9);
+  border-radius: var(--radius-button, 12px);
+  background: var(--color-surface, #ffffff);
+  color: var(--color-text-primary, #0a0a0a);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.driver-alert {
+  padding: 12px 14px;
+  border-radius: var(--radius-button, 12px);
+  font-size: 0.86rem;
+  margin-bottom: 14px;
+}
+
+.driver-alert-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.driver-alert-info {
+  background: #e9f7ec;
+  border: 1px solid var(--color-success, #66ba5c);
+  color: var(--color-brand-dark, #006b41);
 }
 
 .driver-schedule-view {
@@ -187,6 +236,8 @@
 
 .driver-identity-card {
   padding: 18px;
+  background: var(--color-secondary, #fedc01);
+  border-color: #e6c600;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -195,64 +246,30 @@
 
 .driver-identity-label {
   font-size: 0.72rem;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.08em;
-  color: #5c7065;
+  color: var(--color-brand-dark, #006b41);
 }
 
 .driver-identity-card h1 {
   margin: 2px 0 4px;
   font-size: 1.25rem;
-  color: #173b2d;
+  font-weight: 800;
+  color: var(--color-text-primary, #0a0a0a);
 }
 
 .driver-identity-reg {
   font-size: 0.86rem;
-  color: #4d6156;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-}
-
-.driver-realtime-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: #e9f4ee;
-  color: #176b42;
-  padding: 6px 10px;
-  border-radius: 999px;
-  font-size: 0.76rem;
   font-weight: 700;
-  white-space: nowrap;
-}
-
-.driver-rule-banner {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  background: #fffbeb;
-  border: 1px solid #f5c400;
-  border-radius: 12px;
-  padding: 12px 14px;
-  color: #4b3d06;
-  font-size: 0.83rem;
-  line-height: 1.45;
-}
-
-.driver-rule-banner svg {
-  flex-shrink: 0;
-  color: #b78a00;
-  margin-top: 2px;
-}
-
-.driver-rule-banner strong {
-  display: block;
-  margin-bottom: 2px;
+  color: var(--color-brand-dark, #006b41);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 .driver-section-head h2 {
   margin: 4px 0 0;
-  font-size: 1.02rem;
-  color: #173b2d;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-text-primary, #0a0a0a);
 }
 
 .driver-empty-card {
@@ -268,8 +285,8 @@
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: #eef4f0;
-  color: #176b42;
+  background: #e9f7ec;
+  color: var(--color-primary, #018718);
   display: grid;
   place-items: center;
   margin-bottom: 4px;
@@ -277,14 +294,14 @@
 
 .driver-empty-card strong {
   font-size: 1rem;
-  color: #173b2d;
+  color: var(--color-text-primary, #0a0a0a);
 }
 
 .driver-empty-card p {
   margin: 0;
   max-width: 380px;
   font-size: 0.88rem;
-  color: #566a5f;
+  color: var(--color-text-secondary, #686868);
   line-height: 1.5;
 }
 
@@ -299,8 +316,8 @@
 }
 
 .driver-shift-card.is-escalado {
-  border: 2px solid #f5c400;
-  background: #fffdf5;
+  border: 2px solid var(--color-secondary, #fedc01);
+  background: #fffef5;
 }
 
 .driver-shift-top {
@@ -313,42 +330,42 @@
 .driver-shift-date {
   font-size: 0.82rem;
   font-weight: 700;
-  color: #4d6156;
+  color: var(--color-text-secondary, #686868);
 }
 
 .driver-shift-badge {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 4px 10px;
+  padding: 5px 10px;
   border-radius: 999px;
   font-size: 0.74rem;
   font-weight: 800;
 }
 
 .badge-normal {
-  background: #e9f4ee;
-  color: #176b42;
+  background: #e9f7ec;
+  color: var(--color-primary, #018718);
 }
 
 .badge-escalado {
-  background: #f5c400;
-  color: #173b2d;
+  background: var(--color-secondary, #fedc01);
+  color: var(--color-text-primary, #0a0a0a);
 }
 
 .driver-shift-segment {
-  font-size: 1.02rem;
-  font-weight: 700;
-  color: #173b2d;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-brand-dark, #006b41);
   margin-bottom: 10px;
 }
 
 .driver-shift-meta {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  font-size: 0.86rem;
-  color: #42554a;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--color-text-primary, #0a0a0a);
 }
 
 .driver-shift-meta > div {
@@ -358,11 +375,11 @@
 }
 
 .driver-portal-footer {
-  padding: 14px 20px;
-  border-top: 1px solid #dfe6e1;
-  background: #ffffff;
+  padding: 14px 16px;
+  border-top: 1px solid var(--color-border, #d9d9d9);
+  background: var(--color-surface, #ffffff);
   font-size: 0.78rem;
-  color: #5c7065;
+  color: var(--color-text-secondary, #686868);
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;

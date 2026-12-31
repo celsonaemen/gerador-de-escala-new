@@ -1,0 +1,1912 @@
+[
+  {
+    "code": "MGSP0015202",
+    "route": "Água Boa/MG - São Paulo/SP",
+    "origin": "Água Boa/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0151-60"
+  },
+  {
+    "code": "MGSP0015027",
+    "route": "Almenara/MG - São Paulo/SP",
+    "origin": "Almenara/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0153-00, 06-0153-61"
+  },
+  {
+    "code": "GOMG0015048",
+    "route": "Anápolis/GO - Belo Horizonte/MG",
+    "origin": "Anápolis/GO",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "12-0029-60"
+  },
+  {
+    "code": "GORJ0015054",
+    "route": "Anápolis/GO - Rio de Janeiro/RJ",
+    "origin": "Anápolis/GO",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "12-0449-60, 12-0032-00"
+  },
+  {
+    "code": "GORJ0015059",
+    "route": "Anápolis/GO - Rio de Janeiro/RJ",
+    "origin": "Anápolis/GO",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "12-0449-60, 12-0032-00"
+  },
+  {
+    "code": "ESMG0015040",
+    "route": "Anchieta/ES - Belo Horizonte/MG",
+    "origin": "Anchieta/ES",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0091-00, 17-0091-61"
+  },
+  {
+    "code": "SECE0015013",
+    "route": "Aracaju/SE - Juazeiro do Norte/CE",
+    "origin": "Aracaju/SE",
+    "destination": "Juazeiro do Norte/CE",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "21-0032-00"
+  },
+  {
+    "code": "SESP0015170",
+    "route": "Aracaju/SE - Santos/SP",
+    "origin": "Aracaju/SE",
+    "destination": "Santos/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "21-0041-00, 21-0041-61"
+  },
+  {
+    "code": "SESP0015178",
+    "route": "Aracaju/SE - São Paulo/SP",
+    "origin": "Aracaju/SE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "21-0036-60"
+  },
+  {
+    "code": "MGSP0015070",
+    "route": "Araçuaí/MG - Ribeirão Preto/SP",
+    "origin": "Araçuaí/MG",
+    "destination": "Ribeirão Preto/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0139-00, 06-0139-61"
+  },
+  {
+    "code": "MGES0015051",
+    "route": "Belo Horizonte/MG - Anchieta/ES",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Anchieta/ES",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0121-61, 06-0121-00, 06-0121-41"
+  },
+  {
+    "code": "MGSP0015211",
+    "route": "Belo Horizonte/MG - Bauru/SP",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Bauru/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0144-60"
+  },
+  {
+    "code": "MGMS0015208",
+    "route": "Belo Horizonte/MG - Campo Grande V.T.LAGOAS/MS",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Campo Grande V.T.LAGOAS/MS",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "MGMS0015153",
+    "route": "Belo Horizonte/MG - Campo Grande VIA SP255/MS",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Campo Grande VIA SP255/MS",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "MGMS0015132",
+    "route": "Belo Horizonte/MG - Campo Grande/MS",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Campo Grande/MS",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0134-61, 06-0161-00, 06-0127-00, 06-0143-60, 06-0134-00"
+  },
+  {
+    "code": "MGMS0015210",
+    "route": "Belo Horizonte/MG - Campo Grande/MS",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Campo Grande/MS",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0134-61, 06-0161-00, 06-0127-00, 06-0143-60, 06-0134-00"
+  },
+  {
+    "code": "MGES0015073",
+    "route": "Belo Horizonte/MG - Conceição da Barra/ES",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Conceição da Barra/ES",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0137-61, 06-0137-00"
+  },
+  {
+    "code": "MGMT0015128",
+    "route": "Belo Horizonte/MG - Cuiabá/MT",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Cuiabá/MT",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0155-60"
+  },
+  {
+    "code": "MGPR0015023",
+    "route": "Belo Horizonte/MG - Curitiba/PR",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Curitiba/PR",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0126-00, 06-0126-61"
+  },
+  {
+    "code": "MGPR0015095",
+    "route": "Belo Horizonte/MG - Foz do Iguaçu/PR",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Foz do Iguaçu/PR",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0141-60"
+  },
+  {
+    "code": "MGGO0015209",
+    "route": "Belo Horizonte/MG - Goiânia/GO",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Goiânia/GO",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0135-00, 06-0135-61"
+  },
+  {
+    "code": "MGES0015090",
+    "route": "Belo Horizonte/MG - Marataízes - VIA MANHUAÇU/ES",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Marataízes - VIA MANHUAÇU/ES",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "MGRN0015129",
+    "route": "Belo Horizonte/MG - Natal/RN",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Natal/RN",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0157-60"
+  },
+  {
+    "code": "MGBA0015177",
+    "route": "Belo Horizonte/MG - Porto Seguro/BA",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Porto Seguro/BA",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0136-00"
+  },
+  {
+    "code": "MGPE0015130",
+    "route": "Belo Horizonte/MG - Recife/PE",
+    "origin": "Belo Horizonte/MG",
+    "destination": "Recife/PE",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0158-60"
+  },
+  {
+    "code": "MGSP0015072",
+    "route": "Belo Horizonte/MG - São José do Rio Preto/SP",
+    "origin": "Belo Horizonte/MG",
+    "destination": "São José do Rio Preto/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0142-60"
+  },
+  {
+    "code": "BASP0015185",
+    "route": "Bom Jesus da Lapa/BA - Campinas/SP",
+    "origin": "Bom Jesus da Lapa/BA",
+    "destination": "Campinas/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 5,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0069-00, 05-0069-61"
+  },
+  {
+    "code": "BASP0015033",
+    "route": "Bom Jesus da Lapa/BA - São Paulo/SP",
+    "origin": "Bom Jesus da Lapa/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0312-60, 05-0102-00, 05-0073-60, 05-0102-61"
+  },
+  {
+    "code": "BASP0015123",
+    "route": "Bom Jesus da Lapa/BA - São Paulo/SP",
+    "origin": "Bom Jesus da Lapa/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0312-60, 05-0102-00, 05-0073-60, 05-0102-61"
+  },
+  {
+    "code": "BASP0015127",
+    "route": "Bom Jesus da Lapa/BA - São Paulo/SP",
+    "origin": "Bom Jesus da Lapa/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0312-60, 05-0102-00, 05-0073-60, 05-0102-61"
+  },
+  {
+    "code": "DFSP0015057",
+    "route": "Brasília/DF - Aparecida/SP",
+    "origin": "Brasília/DF",
+    "destination": "Aparecida/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "12-0023-00, 12-0023-61"
+  },
+  {
+    "code": "BASP0015121",
+    "route": "Camaçari/BA - São Paulo/SP",
+    "origin": "Camaçari/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0090-61, 05-0090-00"
+  },
+  {
+    "code": "SPMG0015046",
+    "route": "Campinas/SP - Belo Horizonte - VIA ROD. DOM PEDRO I/MG",
+    "origin": "Campinas/SP",
+    "destination": "Belo Horizonte - VIA ROD. DOM PEDRO I/MG",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "SPMG0015043",
+    "route": "Campinas/SP - Belo Horizonte/MG",
+    "origin": "Campinas/SP",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-0209-00, 08-0023-60, 08-0209-61"
+  },
+  {
+    "code": "MSPE0015186",
+    "route": "Campo Grande/MS - Recife/PE",
+    "origin": "Campo Grande/MS",
+    "destination": "Recife/PE",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "19-0096-00, 19-0096-61"
+  },
+  {
+    "code": "MGSP0015030",
+    "route": "Caraí/MG - São Paulo/SP",
+    "origin": "Caraí/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0543-00"
+  },
+  {
+    "code": "GOMG0015212",
+    "route": "Ceres/GO - Belo Horizonte/MG",
+    "origin": "Ceres/GO",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "12-0030-00"
+  },
+  {
+    "code": "ESRO0015191",
+    "route": "Colatina/ES - Porto Velho/RO",
+    "origin": "Colatina/ES",
+    "destination": "Porto Velho/RO",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0086-00"
+  },
+  {
+    "code": "ESRJ0015010",
+    "route": "Conceição da Barra/ES - Rio de Janeiro/RJ",
+    "origin": "Conceição da Barra/ES",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0119-00, 17-0119-61"
+  },
+  {
+    "code": "CERJ0015091",
+    "route": "Crateús/CE - Rio de Janeiro/RJ",
+    "origin": "Crateús/CE",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0014-00"
+  },
+  {
+    "code": "CESP0015102",
+    "route": "Crateús/CE - São Paulo/SP",
+    "origin": "Crateús/CE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0016-00, 03-0127-00"
+  },
+  {
+    "code": "CESP0015173",
+    "route": "Crateús/CE - São Paulo/SP",
+    "origin": "Crateús/CE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0016-00, 03-0127-00"
+  },
+  {
+    "code": "CERN0015172",
+    "route": "Crato/CE - Natal/RN",
+    "origin": "Crato/CE",
+    "destination": "Natal/RN",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0012-00, 03-0012-61"
+  },
+  {
+    "code": "RNSP0015137",
+    "route": "Currais Novos/RN - São Paulo/SP",
+    "origin": "Currais Novos/RN",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0027-00, 14-0027-61, 14-0031-00"
+  },
+  {
+    "code": "RNSP0015169",
+    "route": "Currais Novos/RN - São Paulo/SP",
+    "origin": "Currais Novos/RN",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0027-00, 14-0027-61, 14-0031-00"
+  },
+  {
+    "code": "MGSP0015025",
+    "route": "Diamantina/MG - São Paulo/SP",
+    "origin": "Diamantina/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0147-60"
+  },
+  {
+    "code": "MGSP0015131",
+    "route": "Espinosa/MG - Aparecida/SP",
+    "origin": "Espinosa/MG",
+    "destination": "Aparecida/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0160-00"
+  },
+  {
+    "code": "MGSP0015075",
+    "route": "Espinosa/MG - São Paulo/SP",
+    "origin": "Espinosa/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0145-60"
+  },
+  {
+    "code": "BASP0015100",
+    "route": "Euclides da Cunha/BA - São Paulo/SP",
+    "origin": "Euclides da Cunha/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0070-00, 05-0070-61"
+  },
+  {
+    "code": "BASP0015200",
+    "route": "Feira de Santana/BA - São Paulo - VIA MARACAS/BA/SP",
+    "origin": "Feira de Santana/BA",
+    "destination": "São Paulo - VIA MARACAS/BA/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "CEMG0015086",
+    "route": "Fortaleza/CE - Belo Horizonte/MG",
+    "origin": "Fortaleza/CE",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0015-60"
+  },
+  {
+    "code": "CEPI0015084",
+    "route": "Fortaleza/CE - Floriano/PI",
+    "origin": "Fortaleza/CE",
+    "destination": "Floriano/PI",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0010-00, 03-0010-61, 03-0013-00"
+  },
+  {
+    "code": "CESP0015105",
+    "route": "Fortaleza/CE - São Paulo/SP",
+    "origin": "Fortaleza/CE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0126-00, 03-0018-00, 03-0018-61"
+  },
+  {
+    "code": "CESP0015188",
+    "route": "Fortaleza/CE - São Paulo/SP",
+    "origin": "Fortaleza/CE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 5,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0126-00, 03-0018-00, 03-0018-61"
+  },
+  {
+    "code": "PESP0015113",
+    "route": "Garanhuns/PE - São Paulo - Via BR 381/SP",
+    "origin": "Garanhuns/PE",
+    "destination": "São Paulo - Via BR 381/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "PESP0015116",
+    "route": "Garanhuns/PE - São Paulo/SP",
+    "origin": "Garanhuns/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0053-00, 04-0053-61, 04-0064-60"
+  },
+  {
+    "code": "PESP0015151",
+    "route": "Garanhuns/PE - São Paulo/SP",
+    "origin": "Garanhuns/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0053-00, 04-0053-61, 04-0064-60"
+  },
+  {
+    "code": "PESP0015159",
+    "route": "Garanhuns/PE - São Paulo/SP",
+    "origin": "Garanhuns/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0053-00, 04-0053-61, 04-0064-60"
+  },
+  {
+    "code": "PESP0015175",
+    "route": "Garanhuns/PE - São Paulo/SP",
+    "origin": "Garanhuns/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0053-00, 04-0053-61, 04-0064-60"
+  },
+  {
+    "code": "PESP0015181",
+    "route": "Garanhuns/PE - São Paulo/SP",
+    "origin": "Garanhuns/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0053-00, 04-0053-61, 04-0064-60"
+  },
+  {
+    "code": "GOMG0015049",
+    "route": "Goiânia/GO - Belo Horizonte/MG",
+    "origin": "Goiânia/GO",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "12-0031-60"
+  },
+  {
+    "code": "GOBA0015164",
+    "route": "Goiânia/GO - Porto Seguro/BA",
+    "origin": "Goiânia/GO",
+    "destination": "Porto Seguro/BA",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "12-0024-00, 12-0024-61"
+  },
+  {
+    "code": "GOMG0015096",
+    "route": "Goiânia/GO - São Gotardo/MG",
+    "origin": "Goiânia/GO",
+    "destination": "São Gotardo/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "12-0028-00, 12-0028-61"
+  },
+  {
+    "code": "BAMG0015088",
+    "route": "Guanambi/BA - Belo Horizonte/MG",
+    "origin": "Guanambi/BA",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "BASP0015122",
+    "route": "Guanambi/BA - São Paulo/SP",
+    "origin": "Guanambi/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0097-00, 05-0310-60"
+  },
+  {
+    "code": "BASP0015125",
+    "route": "Guanambi/BA - São Paulo/SP",
+    "origin": "Guanambi/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0097-00, 05-0310-60"
+  },
+  {
+    "code": "MGSP0015216",
+    "route": "Guanhães/MG - Osasco/SP",
+    "origin": "Guanhães/MG",
+    "destination": "Osasco/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "MGSP0015031",
+    "route": "Guanhães/MG - São Paulo/SP",
+    "origin": "Guanhães/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0551-60"
+  },
+  {
+    "code": "ESMG0015080",
+    "route": "Guarapari/ES - Belo Horizonte - Via João Monlevade (MG)/MG",
+    "origin": "Guarapari/ES",
+    "destination": "Belo Horizonte - Via João Monlevade (MG)/MG",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 16,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "ESMG0015218",
+    "route": "Guarapari/ES - Betim/MG",
+    "origin": "Guarapari/ES",
+    "destination": "Betim/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "ESMG0015082",
+    "route": "Guarapari/ES - Governador Valadares/MG",
+    "origin": "Guarapari/ES",
+    "destination": "Governador Valadares/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0088-00, 17-0088-61"
+  },
+  {
+    "code": "ESMG0015041",
+    "route": "Guarapari/ES - Ipatinga/MG",
+    "origin": "Guarapari/ES",
+    "destination": "Ipatinga/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0087-00, 17-0125-60, 17-0087-61"
+  },
+  {
+    "code": "ESMG0015060",
+    "route": "Guarapari/ES - Ipatinga/MG",
+    "origin": "Guarapari/ES",
+    "destination": "Ipatinga/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0087-00, 17-0125-60, 17-0087-61"
+  },
+  {
+    "code": "ESMG0015079",
+    "route": "Guarapari/ES - Ouro Preto/MG",
+    "origin": "Guarapari/ES",
+    "destination": "Ouro Preto/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0083-00, 17-0083-61"
+  },
+  {
+    "code": "SPMG0015224",
+    "route": "Guarulhos/SP - Belo Horizonte/MG",
+    "origin": "Guarulhos/SP",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "CERJ0015092",
+    "route": "Iguatu/CE - Rio de Janeiro/RJ",
+    "origin": "Iguatu/CE",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0103-60"
+  },
+  {
+    "code": "CESP0015104",
+    "route": "Iguatu/CE - São Paulo/SP",
+    "origin": "Iguatu/CE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 5,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0121-60"
+  },
+  {
+    "code": "BAMG0015108",
+    "route": "Ilhéus/BA - Belo Horizonte/MG",
+    "origin": "Ilhéus/BA",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0075-00, 05-0075-61"
+  },
+  {
+    "code": "BASP0015220",
+    "route": "Ilhéus/BA - Guarulhos/SP",
+    "origin": "Ilhéus/BA",
+    "destination": "Guarulhos/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "BASP0015119",
+    "route": "Ilhéus/BA - Piracicaba/SP",
+    "origin": "Ilhéus/BA",
+    "destination": "Piracicaba/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0085-00"
+  },
+  {
+    "code": "BARJ0015052",
+    "route": "Ilhéus/BA - Rio de Janeiro/RJ",
+    "origin": "Ilhéus/BA",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0311-00"
+  },
+  {
+    "code": "BASP0015064",
+    "route": "Ilhéus/BA - São Paulo - Via Canavieiras (BA)/SP",
+    "origin": "Ilhéus/BA",
+    "destination": "São Paulo - Via Canavieiras (BA)/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "BASP0015157",
+    "route": "Ilhéus/BA - São Paulo - VIA IBICUI (BA)/SP",
+    "origin": "Ilhéus/BA",
+    "destination": "São Paulo - VIA IBICUI (BA)/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "BASP0015118",
+    "route": "Ilhéus/BA - São Paulo/SP",
+    "origin": "Ilhéus/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0078-61, 05-0314-60, 05-0084-60, 05-0246-60, 05-0078-00"
+  },
+  {
+    "code": "BASP0015213",
+    "route": "Ilhéus/BA - São Paulo/SP",
+    "origin": "Ilhéus/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0078-61, 05-0314-60, 05-0084-60, 05-0246-60, 05-0078-00"
+  },
+  {
+    "code": "SESP0015180",
+    "route": "Itabaiana/SE - Santos/SP",
+    "origin": "Itabaiana/SE",
+    "destination": "Santos/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "21-0038-60, 21-0035-00, 21-0035-61"
+  },
+  {
+    "code": "SESP0015199",
+    "route": "Itabaiana/SE - Santos/SP",
+    "origin": "Itabaiana/SE",
+    "destination": "Santos/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "21-0038-60, 21-0035-00, 21-0035-61"
+  },
+  {
+    "code": "SESP0015179",
+    "route": "Itabaiana/SE - São Paulo/SP",
+    "origin": "Itabaiana/SE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "21-0037-60"
+  },
+  {
+    "code": "BASP0015066",
+    "route": "Itanhém/BA - São Paulo/SP",
+    "origin": "Itanhém/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0257-00, 05-0257-61"
+  },
+  {
+    "code": "MGGO0015008",
+    "route": "Ituiutaba/MG - Paranaiguara/GO",
+    "origin": "Ituiutaba/MG",
+    "destination": "Paranaiguara/GO",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0122-00"
+  },
+  {
+    "code": "MGGO0015018",
+    "route": "Ituiutaba/MG - São Simão/GO",
+    "origin": "Ituiutaba/MG",
+    "destination": "São Simão/GO",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0125-00"
+  },
+  {
+    "code": "BASP0015146",
+    "route": "Jacobina/BA - São Paulo/SP",
+    "origin": "Jacobina/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0101-60"
+  },
+  {
+    "code": "MGSP0015217",
+    "route": "Januária/MG - Osasco/SP",
+    "origin": "Januária/MG",
+    "destination": "Osasco/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "MGSP0015026",
+    "route": "Januária/MG - São Paulo/SP",
+    "origin": "Januária/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0148-00, 06-0148-61"
+  },
+  {
+    "code": "BASP0015197",
+    "route": "Jequié/BA - Campinas/SP",
+    "origin": "Jequié/BA",
+    "destination": "Campinas/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0237-60"
+  },
+  {
+    "code": "BASP0015062",
+    "route": "Jequié/BA - São Paulo via BR 381/SP",
+    "origin": "Jequié/BA",
+    "destination": "São Paulo via BR 381/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "PBRJ0015097",
+    "route": "João Pessoa/PB - Rio de Janeiro/RJ",
+    "origin": "João Pessoa/PB",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "13-0009-60"
+  },
+  {
+    "code": "BAPI0015087",
+    "route": "Juazeiro/BA - São Raimundo Nonato/PI",
+    "origin": "Juazeiro/BA",
+    "destination": "São Raimundo Nonato/PI",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0059-00"
+  },
+  {
+    "code": "MGMT0015161",
+    "route": "Juiz de Fora/MG - Cuiabá/MT",
+    "origin": "Juiz de Fora/MG",
+    "destination": "Cuiabá/MT",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0156-00"
+  },
+  {
+    "code": "PESP0015221",
+    "route": "Lajedo/PE - Osasco/SP",
+    "origin": "Lajedo/PE",
+    "destination": "Osasco/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "PESP0015111",
+    "route": "Lajedo/PE - São Paulo/SP",
+    "origin": "Lajedo/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0051-00, 04-0051-61"
+  },
+  {
+    "code": "ALPB0015012",
+    "route": "Maceió/AL - João Pessoa/PB",
+    "origin": "Maceió/AL",
+    "destination": "João Pessoa/PB",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "20-0015-60"
+  },
+  {
+    "code": "ALRJ0015083",
+    "route": "Maceió/AL - Rio de Janeiro/RJ",
+    "origin": "Maceió/AL",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "20-0020-60"
+  },
+  {
+    "code": "ALSP0015140",
+    "route": "Maceió/AL - São Paulo/SP",
+    "origin": "Maceió/AL",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "20-0041-60"
+  },
+  {
+    "code": "MGRO0015195",
+    "route": "Mantena/MG - Porto Velho/RO",
+    "origin": "Mantena/MG",
+    "destination": "Porto Velho/RO",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0150-00, 06-0150-61"
+  },
+  {
+    "code": "BASP0015035",
+    "route": "Miguel Calmon/BA - São Paulo/SP",
+    "origin": "Miguel Calmon/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0072-00, 05-0072-61"
+  },
+  {
+    "code": "BASP0015101",
+    "route": "Monte Santo/BA - São Paulo/SP",
+    "origin": "Monte Santo/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0071-00, 05-0071-61"
+  },
+  {
+    "code": "MGSP0015074",
+    "route": "Montes Claros/MG - São Paulo - VIA MATOZINHOS/SP",
+    "origin": "Montes Claros/MG",
+    "destination": "São Paulo - VIA MATOZINHOS/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "MGSP0015037",
+    "route": "Montes Claros/MG - São Paulo/SP",
+    "origin": "Montes Claros/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0128-60, 06-0133-00"
+  },
+  {
+    "code": "RNRJ0015142",
+    "route": "Mossoró/RN - Rio de Janeiro/RJ",
+    "origin": "Mossoró/RN",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0025-00"
+  },
+  {
+    "code": "RNSP0015135",
+    "route": "Mossoró/RN - São Paulo/SP",
+    "origin": "Mossoró/RN",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0005-61, 14-0034-60, 14-0005-00"
+  },
+  {
+    "code": "RNSP0015138",
+    "route": "Mossoró/RN - São Paulo/SP",
+    "origin": "Mossoró/RN",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0005-61, 14-0034-60, 14-0005-00"
+  },
+  {
+    "code": "RNSP0015155",
+    "route": "Mossoró/RN - São Paulo/SP",
+    "origin": "Mossoró/RN",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0005-61, 14-0034-60, 14-0005-00"
+  },
+  {
+    "code": "RNSE0015053",
+    "route": "Natal/RN - Aracaju/SE",
+    "origin": "Natal/RN",
+    "destination": "Aracaju/SE",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0006-60"
+  },
+  {
+    "code": "RNAL0015055",
+    "route": "Natal/RN - Maceió/AL",
+    "origin": "Natal/RN",
+    "destination": "Maceió/AL",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0033-60"
+  },
+  {
+    "code": "RNSP0015168",
+    "route": "Natal/RN - São Paulo/SP",
+    "origin": "Natal/RN",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0004-00, 14-0004-61"
+  },
+  {
+    "code": "RNSP0015184",
+    "route": "Natal/RN - São Paulo/SP",
+    "origin": "Natal/RN",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "14-0004-00, 14-0004-61"
+  },
+  {
+    "code": "BAMG0015006",
+    "route": "Nova Viçosa/BA - Frei Inocêncio/MG",
+    "origin": "Nova Viçosa/BA",
+    "destination": "Frei Inocêncio/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0256-00"
+  },
+  {
+    "code": "SPMG0015222",
+    "route": "Osasco/SP - Belo Horizonte/MG",
+    "origin": "Osasco/SP",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "PBSP0015076",
+    "route": "Patos/PB - São Paulo/SP",
+    "origin": "Patos/PB",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "13-0050-00, 13-0050-61, 13-0008-00, 13-0008-61, 13-0042-60"
+  },
+  {
+    "code": "PBSP0015078",
+    "route": "Patos/PB - São Paulo/SP",
+    "origin": "Patos/PB",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "13-0050-00, 13-0050-61, 13-0008-00, 13-0008-61, 13-0042-60"
+  },
+  {
+    "code": "PBSP0015165",
+    "route": "Patos/PB - São Paulo/SP",
+    "origin": "Patos/PB",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "13-0050-00, 13-0050-61, 13-0008-00, 13-0008-61, 13-0042-60"
+  },
+  {
+    "code": "PBSP0015166",
+    "route": "Patos/PB - São Paulo/SP",
+    "origin": "Patos/PB",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "13-0050-00, 13-0050-61, 13-0008-00, 13-0008-61, 13-0042-60"
+  },
+  {
+    "code": "PBSP0015167",
+    "route": "Patos/PB - São Paulo/SP",
+    "origin": "Patos/PB",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "13-0050-00, 13-0050-61, 13-0008-00, 13-0008-61, 13-0042-60"
+  },
+  {
+    "code": "BASP0015124",
+    "route": "Paulo Afonso/BA - São Paulo/SP",
+    "origin": "Paulo Afonso/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0238-60"
+  },
+  {
+    "code": "PESP0015098",
+    "route": "Petrolina/PE - São Paulo/SP",
+    "origin": "Petrolina/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0025-60, 04-0040-60"
+  },
+  {
+    "code": "PESP0015107",
+    "route": "Petrolina/PE - São Paulo/SP",
+    "origin": "Petrolina/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0025-60, 04-0040-60"
+  },
+  {
+    "code": "PEPI0015099",
+    "route": "Petrolina/PE - Teresina/PI",
+    "origin": "Petrolina/PE",
+    "destination": "Teresina/PI",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0024-61, 04-0024-00"
+  },
+  {
+    "code": "MGSP0015201",
+    "route": "Pirapora/MG - São Paulo/SP",
+    "origin": "Pirapora/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0146-60"
+  },
+  {
+    "code": "BAMG0015143",
+    "route": "Porto Seguro/BA - Belo Horizonte/MG",
+    "origin": "Porto Seguro/BA",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 14,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0092-41, 05-0092-60"
+  },
+  {
+    "code": "BARJ0015112",
+    "route": "Porto Seguro/BA - Rio de Janeiro/RJ",
+    "origin": "Porto Seguro/BA",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0087-00, 05-0088-60"
+  },
+  {
+    "code": "BARJ0015114",
+    "route": "Porto Seguro/BA - Rio de Janeiro/RJ",
+    "origin": "Porto Seguro/BA",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0087-00, 05-0088-60"
+  },
+  {
+    "code": "BAMG0015005",
+    "route": "Porto Seguro/BA - Salto da Divisa/MG",
+    "origin": "Porto Seguro/BA",
+    "destination": "Salto da Divisa/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0096-00"
+  },
+  {
+    "code": "BASP0015115",
+    "route": "Porto Seguro/BA - São Paulo/SP",
+    "origin": "Porto Seguro/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0091-00, 05-0091-61"
+  },
+  {
+    "code": "ROSP0015187",
+    "route": "Porto Velho/RO - São Paulo/SP",
+    "origin": "Porto Velho/RO",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "22-0000-00, 22-0000-61"
+  },
+  {
+    "code": "ROMG0015171",
+    "route": "Porto Velho/RO - Uberlândia/MG",
+    "origin": "Porto Velho/RO",
+    "destination": "Uberlândia/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "22-0032-60"
+  },
+  {
+    "code": "BAMG0015002",
+    "route": "Prado/BA - Belo Horizonte/MG",
+    "origin": "Prado/BA",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0080-60, 05-0228-00"
+  },
+  {
+    "code": "BAMG0015004",
+    "route": "Prado/BA - Belo Horizonte/MG",
+    "origin": "Prado/BA",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0080-60, 05-0228-00"
+  },
+  {
+    "code": "BASP0015089",
+    "route": "Prado/BA - São Paulo - VIA CARAVELAS (BA)/SP",
+    "origin": "Prado/BA",
+    "destination": "São Paulo - VIA CARAVELAS (BA)/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "BASP0015147",
+    "route": "Prado/BA - São Paulo - VIA RIO DE JANEIRO/RJ/SP",
+    "origin": "Prado/BA",
+    "destination": "São Paulo - VIA RIO DE JANEIRO/RJ/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "CESP0015103",
+    "route": "Quixadá/CE - São Paulo/SP",
+    "origin": "Quixadá/CE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0020-61, 03-0020-00"
+  },
+  {
+    "code": "PEPR0015150",
+    "route": "Recife/PE - Curitiba/PR",
+    "origin": "Recife/PE",
+    "destination": "Curitiba/PR",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0021-00, 04-0021-61"
+  },
+  {
+    "code": "PEPR0015160",
+    "route": "Recife/PE - Foz do Iguaçu/PR",
+    "origin": "Recife/PE",
+    "destination": "Foz do Iguaçu/PR",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0055-00"
+  },
+  {
+    "code": "PERJ0015093",
+    "route": "Recife/PE - Rio de Janeiro/RJ",
+    "origin": "Recife/PE",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0019-60"
+  },
+  {
+    "code": "PESP0015174",
+    "route": "Recife/PE - São José do Rio Preto/SP",
+    "origin": "Recife/PE",
+    "destination": "São José do Rio Preto/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0057-60, 04-0017-00"
+  },
+  {
+    "code": "PESP0015192",
+    "route": "Recife/PE - São José do Rio Preto/SP",
+    "origin": "Recife/PE",
+    "destination": "São José do Rio Preto/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0057-60, 04-0017-00"
+  },
+  {
+    "code": "PESP0015106",
+    "route": "Recife/PE - São Paulo/SP",
+    "origin": "Recife/PE",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "04-0018-61, 04-0018-00"
+  },
+  {
+    "code": "RJRN0015133",
+    "route": "Rio de Janeiro/RJ - Natal/RN",
+    "origin": "Rio de Janeiro/RJ",
+    "destination": "Natal/RN",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "07-0029-00, 07-0029-61"
+  },
+  {
+    "code": "BAMG0015039",
+    "route": "Salvador/BA - Almenara/MG",
+    "origin": "Salvador/BA",
+    "destination": "Almenara/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0221-00"
+  },
+  {
+    "code": "BAMG0015034",
+    "route": "Salvador/BA - Belo Horizonte/MG",
+    "origin": "Salvador/BA",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 7,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0065-60"
+  },
+  {
+    "code": "BASP0015117",
+    "route": "Salvador/BA - Campinas/SP",
+    "origin": "Salvador/BA",
+    "destination": "Campinas/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0083-00, 05-0083-61"
+  },
+  {
+    "code": "BAPR0015176",
+    "route": "Salvador/BA - Foz do Iguaçu/PR",
+    "origin": "Salvador/BA",
+    "destination": "Foz do Iguaçu/PR",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0068-60, 05-0316-00"
+  },
+  {
+    "code": "BAPR0015193",
+    "route": "Salvador/BA - Foz do Iguaçu/PR",
+    "origin": "Salvador/BA",
+    "destination": "Foz do Iguaçu/PR",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0068-60, 05-0316-00"
+  },
+  {
+    "code": "BARN0015144",
+    "route": "Salvador/BA - Natal/RN",
+    "origin": "Salvador/BA",
+    "destination": "Natal/RN",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0094-00, 05-0094-61"
+  },
+  {
+    "code": "BASP0015156",
+    "route": "Salvador/BA - São Paulo/SP",
+    "origin": "Salvador/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0241-60"
+  },
+  {
+    "code": "BAPI0015109",
+    "route": "Salvador/BA - Teresina/PI",
+    "origin": "Salvador/BA",
+    "destination": "Teresina/PI",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0076-00, 05-0076-61"
+  },
+  {
+    "code": "BASP0015029",
+    "route": "Santana/BA - São Paulo/SP",
+    "origin": "Santana/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0220-61, 05-0220-00"
+  },
+  {
+    "code": "SPMG0015223",
+    "route": "Santo André/SP - Belo Horizonte/MG",
+    "origin": "Santo André/SP",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "MGSP0015038",
+    "route": "São Francisco/MG - São Paulo/SP",
+    "origin": "São Francisco/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0149-00, 06-0149-61"
+  },
+  {
+    "code": "MGSP0015067",
+    "route": "São João do Paraíso/MG - São Paulo/SP",
+    "origin": "São João do Paraíso/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0420-00, 06-0420-61, 06-0159-60"
+  },
+  {
+    "code": "MGSP0015203",
+    "route": "São João do Paraíso/MG - São Paulo/SP",
+    "origin": "São João do Paraíso/MG",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0420-00, 06-0420-61, 06-0159-60"
+  },
+  {
+    "code": "SPPE0015183",
+    "route": "São José do Rio Preto/SP - Recife Via BR 153/PE",
+    "origin": "São José do Rio Preto/SP",
+    "destination": "Recife Via BR 153/PE",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "SPBA0015134",
+    "route": "São José do Rio Preto/SP - Vitória da Conquista/BA",
+    "origin": "São José do Rio Preto/SP",
+    "destination": "Vitória da Conquista/BA",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-0224-60"
+  },
+  {
+    "code": "MGDF0015071",
+    "route": "São Lourenço/MG - Brasília/DF",
+    "origin": "São Lourenço/MG",
+    "destination": "Brasília/DF",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0138-00, 06-0138-61"
+  },
+  {
+    "code": "SPMG0015017",
+    "route": "São Paulo/SP - Araçuaí/MG",
+    "origin": "São Paulo/SP",
+    "destination": "Araçuaí/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-0221-60"
+  },
+  {
+    "code": "SPMG0015044",
+    "route": "São Paulo/SP - Belo Horizonte - VIA CAMPINAS (SP)/MG",
+    "origin": "São Paulo/SP",
+    "destination": "Belo Horizonte - VIA CAMPINAS (SP)/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "SPMG0015032",
+    "route": "São Paulo/SP - Belo Horizonte/MG",
+    "origin": "São Paulo/SP",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva + Leito",
+    "scheduleCount": 24,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-0018-41, 08-0018-61, 08-0210-60, 08-0018-00"
+  },
+  {
+    "code": "SPBA0015020",
+    "route": "São Paulo/SP - Cordeiros/BA",
+    "origin": "São Paulo/SP",
+    "destination": "Cordeiros/BA",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-0232-00"
+  },
+  {
+    "code": "SPBA0015077",
+    "route": "São Paulo/SP - Jacaraci/BA",
+    "origin": "São Paulo/SP",
+    "destination": "Jacaraci/BA",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-0356-00"
+  },
+  {
+    "code": "SPMG0015056",
+    "route": "São Paulo/SP - Minas Novas - VIA ÁGUIA BOA (MG)/MG",
+    "origin": "São Paulo/SP",
+    "destination": "Minas Novas - VIA ÁGUIA BOA (MG)/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "SPMG0015050",
+    "route": "São Paulo/SP - Minas Novas/MG",
+    "origin": "São Paulo/SP",
+    "destination": "Minas Novas/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-0225-00, 08-0225-61, 08-0223-60"
+  },
+  {
+    "code": "SPMG0015019",
+    "route": "São Paulo/SP - Pedra Azul/MG",
+    "origin": "São Paulo/SP",
+    "destination": "Pedra Azul/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-0228-00"
+  },
+  {
+    "code": "SPPE0015194",
+    "route": "São Paulo/SP - Petrolina Via Belo Horizonte/PE",
+    "origin": "São Paulo/SP",
+    "destination": "Petrolina Via Belo Horizonte/PE",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "SPBA0015190",
+    "route": "São Paulo/SP - Ribeira do Pombal/BA",
+    "origin": "São Paulo/SP",
+    "destination": "Ribeira do Pombal/BA",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "08-1037-00"
+  },
+  {
+    "code": "ESMG0015081",
+    "route": "Serra/ES - Belo Horizonte - Via João Monlevade/MG",
+    "origin": "Serra/ES",
+    "destination": "Belo Horizonte - Via João Monlevade/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "CERJ0015149",
+    "route": "Sobral/CE - Rio de Janeiro/RJ",
+    "origin": "Sobral/CE",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "03-0101-00, 03-0101-61"
+  },
+  {
+    "code": "CESP0015182",
+    "route": "Sobral/CE - São Paulo - VIA CRATEUS/SP",
+    "origin": "Sobral/CE",
+    "destination": "São Paulo - VIA CRATEUS/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome/variante não idêntico",
+    "legacyCodes": ""
+  },
+  {
+    "code": "MGRJ0015007",
+    "route": "Teófilo Otoni/MG - Rio de Janeiro/RJ",
+    "origin": "Teófilo Otoni/MG",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0119-60"
+  },
+  {
+    "code": "BASP0015219",
+    "route": "Ubatã/BA - Osasco/SP",
+    "origin": "Ubatã/BA",
+    "destination": "Osasco/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Ligação não listada",
+    "legacyCodes": ""
+  },
+  {
+    "code": "BASP0015028",
+    "route": "Ubatã/BA - Ribeirão Preto/SP",
+    "origin": "Ubatã/BA",
+    "destination": "Ribeirão Preto/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0039-61, 05-0039-00"
+  },
+  {
+    "code": "BASP0015145",
+    "route": "Ubatã/BA - São Paulo/SP",
+    "origin": "Ubatã/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0100-00, 05-0100-61"
+  },
+  {
+    "code": "MGPE0015162",
+    "route": "Uberlândia/MG - Recife/PE",
+    "origin": "Uberlândia/MG",
+    "destination": "Recife/PE",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "06-0539-60"
+  },
+  {
+    "code": "ALRJ0015141",
+    "route": "União dos Palmares/AL - Rio de Janeiro/RJ",
+    "origin": "União dos Palmares/AL",
+    "destination": "Rio de Janeiro/RJ",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "20-0043-00"
+  },
+  {
+    "code": "BASP0015063",
+    "route": "Valença/BA - São Paulo/SP",
+    "origin": "Valença/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0086-00, 05-0086-61, 05-0308-60"
+  },
+  {
+    "code": "BASP0015065",
+    "route": "Valença/BA - São Paulo/SP",
+    "origin": "Valença/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0086-00, 05-0086-61, 05-0308-60"
+  },
+  {
+    "code": "BASP0015120",
+    "route": "Valença/BA - São Paulo/SP",
+    "origin": "Valença/BA",
+    "destination": "São Paulo/SP",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0086-00, 05-0086-61, 05-0308-60"
+  },
+  {
+    "code": "BAMG0015003",
+    "route": "Vitória da Conquista/BA - Belo Horizonte/MG",
+    "origin": "Vitória da Conquista/BA",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0064-60"
+  },
+  {
+    "code": "BADF0015152",
+    "route": "Vitória da Conquista/BA - Brasília/DF",
+    "origin": "Vitória da Conquista/BA",
+    "destination": "Brasília/DF",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "05-0095-00"
+  },
+  {
+    "code": "ESMG0015021",
+    "route": "Vitória/ES - Belo Horizonte/MG",
+    "origin": "Vitória/ES",
+    "destination": "Belo Horizonte/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 4,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0085-61, 17-0085-00"
+  },
+  {
+    "code": "ESMG0015214",
+    "route": "Vitória/ES - Governador Valadares/MG",
+    "origin": "Vitória/ES",
+    "destination": "Governador Valadares/MG",
+    "classes": "Básica",
+    "scheduleCount": 2,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0089-60"
+  },
+  {
+    "code": "ESMG0015022",
+    "route": "Vitória/ES - Timóteo/MG",
+    "origin": "Vitória/ES",
+    "destination": "Timóteo/MG",
+    "classes": "Básica + Executiva",
+    "scheduleCount": 6,
+    "comparison2022": "Nome correspondente",
+    "legacyCodes": "17-0090-00, 17-0090-61"
+  }
+]
